@@ -2,7 +2,8 @@
 
 用 Rust 開發的 Windows 桌面小工具，可透過瀏覽器官方的遠端偵錯介面（Chrome DevTools Protocol）列出目前開啟的所有分頁，偵測正在播放的串流影片並下載到指定資料夾。
 
-- **打包好的執行檔**：`dist/StreamGrabber.exe`（單一獨立執行檔，可單獨複製使用，只需相依 Windows 系統 DLL）
+- **下載執行檔**：請到 [Releases](https://github.com/lu7766lu7766/rust-stream-downloader/releases) 下載 `StreamGrabber.exe`（單一獨立執行檔，可單獨複製使用，只需相依 Windows 系統 DLL）。若尚未提供，請依「四、開發者自行編譯」自行編譯
+- **使用說明**：[dist/使用說明.txt](dist/使用說明.txt)
 - **支援瀏覽器**：Google Chrome（預設）、Microsoft Edge
 
 ---
@@ -31,7 +32,7 @@
 ## 二、操作步驟
 
 1. 先在瀏覽器中**登入目標網站**，並打開想下載影片的分頁。
-2. 開啟 `dist/StreamGrabber.exe`，選擇瀏覽器（Chrome / Edge）並按「**連線**」，在瀏覽器跳出的提示視窗按「**允許**」。
+2. 開啟 `StreamGrabber.exe`，選擇瀏覽器（Chrome / Edge）並按「**連線**」，在瀏覽器跳出的提示視窗按「**允許**」。
 3. 在左側分頁清單中點選該影片分頁。
 4. 按上方「**選擇資料夾…**」指定下載位置（程式會自動記住上次選擇）。
 5. 在右側偵測到的影片來源清單中按「**下載**」。

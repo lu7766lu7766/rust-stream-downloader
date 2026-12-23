@@ -1,2 +1,3 @@
 /target
-/dist
+/dist/*
+!/dist/使用說明.txt
