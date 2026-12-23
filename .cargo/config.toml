@@ -1,0 +1,5 @@
+[build]
+target-dir = "C:\\rustbuild\\stream_grabber"
+
+[target.x86_64-pc-windows-gnu]
+rustflags = ["-C", "link-self-contained=yes", "-C", "dlltool=C:\\rust\\winlibs\\mingw64\\bin\\dlltool.exe"]
